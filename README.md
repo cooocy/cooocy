@@ -10,7 +10,7 @@
 - 颜值就是生产力
 - Constant YES ☺︎, Constant Class NO ☹︎
 
-#### 📮 Connect With Me
+#### 📮 Reach Me
 
 [![](https://visitor-badge.laobi.icu/badge?page_id=cooocy)](https://visitor-badge.laobi.icu/badge?page_id=cooocy)
 [![](https://img.shields.io/github/stars/cooocy?labelColor=AFCD53&color=EE819E&logo=Undertale)](https://github-readme-stats.vercel.app/api?username=cooocy&hide_title=false&hide_border=true&show_icons=true&include_all_commits=true&line_height=20&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=cn)
