@@ -43,6 +43,7 @@
 #### ❄️ Stats
 
 ![Languages](https://raw.githubusercontent.com/cooocy/cooocy/metrics-assets/metrics-languages.svg)
+![AI](https://wormhole.dcyy.cc/token-tide/token-usage/card.svg?period=7d&tool=all&theme=light&timezone=Asia%2FShanghai)
 
 <!---
 cooocy/cooocy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
