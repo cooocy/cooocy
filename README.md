@@ -42,8 +42,8 @@
 
 #### ❄️ Stats
 
-![Stats](https://raw.githubusercontent.com/cooocy/cooocy/main/profile-summary-card-output/2077/3-stats.svg)
-![Top Langs](https://raw.githubusercontent.com/cooocy/cooocy/main/profile-summary-card-output/2077/1-repos-per-language.svg)
+![Languages](https://raw.githubusercontent.com/cooocy/cooocy/metrics-assets/metrics-languages.svg)
+![Stats](https://raw.githubusercontent.com/cooocy/cooocy/metrics-assets/metrics-stats.svg)
 
 <!---
 cooocy/cooocy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
