@@ -1,0 +1,32 @@
+ name: Metrics
+ on:
+   schedule: [{cron: "0 0 * * *"}]   # 每天 UTC 0 点跑一次
+   workflow_dispatch:                 # 支持手动触发
+   push:
+     branches: ["main"]
+
+ jobs:
+   github-metrics:
+     runs-on: ubuntu-latest
+     permissions:
+       contents: write
+     steps:
+       # ===== 1. Languages 卡片 =====
+       - uses: lowlighter/metrics@latest
+         with:
+           filename: metrics-languages.svg
+           token: ${{ secrets.METRICS_TOKEN }}
+           base: ""
+           plugin_languages: yes
+           plugin_languages_limit: 8
+           plugin_languages_details: bytes-size, percentage
+           config_display: large
+
+       # ===== 2. Contributions 卡片（等距日历） =====
+       - uses: lowlighter/metrics@latest
+         with:
+           filename: metrics-contributions.svg
+           token: ${{ secrets.METRICS_TOKEN }}
+           base: ""
+           plugin_isocalendar: yes
+           plugin_isocalendar_duration: full-year
