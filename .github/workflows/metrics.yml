@@ -1,32 +1,36 @@
- name: Metrics
- on:
-   schedule: [{cron: "0 0 * * *"}]   # 每天 UTC 0 点跑一次
-   workflow_dispatch:                 # 支持手动触发
-   push:
-     branches: ["main"]
+name: Metrics
+on:
+  schedule: [{cron: "0 0 * * *"}]        # 每天 UTC 0 点自动跑
+  workflow_dispatch:                      # 支持手动触发
+  push:
+    branches: ["metrics-assets"]          # 只在 assets 分支变动时触发，不碰 main
 
- jobs:
-   github-metrics:
-     runs-on: ubuntu-latest
-     permissions:
-       contents: write
-     steps:
-       # ===== 1. Languages 卡片 =====
-       - uses: lowlighter/metrics@latest
-         with:
-           filename: metrics-languages.svg
-           token: ${{ secrets.METRICS_TOKEN }}
-           base: ""
-           plugin_languages: yes
-           plugin_languages_limit: 8
-           plugin_languages_details: bytes-size, percentage
-           config_display: large
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # ===== 1. Languages 卡片 =====
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}     # bot token，不污染贡献图
+          committer_branch: metrics-assets          # 推到独立分支，main 保持干净
+          committer_message: "chore: update metrics"
+          base: ""
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_details: bytes-size, percentage
 
-       # ===== 2. Contributions 卡片（等距日历） =====
-       - uses: lowlighter/metrics@latest
-         with:
-           filename: metrics-contributions.svg
-           token: ${{ secrets.METRICS_TOKEN }}
-           base: ""
-           plugin_isocalendar: yes
-           plugin_isocalendar_duration: full-year
+      # ===== 2. 统计数据卡片（stars / repos / commits / PR / issues …） =====
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-stats.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          committer_branch: metrics-assets
+          committer_message: "chore: update metrics"
+          base: header, activity, community, repositories
+          config_display: large
