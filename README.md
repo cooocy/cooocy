@@ -20,7 +20,7 @@
 
 #### 💻 Skills
 
-<a href="https://www.zsh.org" target="_blank" rel="noreferrer"> <img src="https://www.zsh.org/color_vertical_icon.png" alt="zsh" width="40" height="40"/> </a>
+<a href="https://fishshell.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/fishshell.svg" alt="fish" width="40" height="40"/> </a>
 <a href="https://www.vim.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="vim" width="40" height="40"/> </a>
 <a href="https://git-scm.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-plain.svg" alt="git" width="40" height="40"/> </a>
 <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
