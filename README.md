@@ -42,8 +42,8 @@
 
 #### ❄️ Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cooocy&count_private=true&show_icons=true&theme=synthwave)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cooocy&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+![Stats](https://raw.githubusercontent.com/cooocy/cooocy/main/profile-summary-card-output/2077/3-stats.svg)
+![Top Langs](https://raw.githubusercontent.com/cooocy/cooocy/main/profile-summary-card-output/2077/1-repos-per-language.svg)
 
 <!---
 cooocy/cooocy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
