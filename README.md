@@ -43,7 +43,6 @@
 #### ❄️ Stats
 
 ![Languages](https://raw.githubusercontent.com/cooocy/cooocy/metrics-assets/metrics-languages.svg)
-![Stats](https://raw.githubusercontent.com/cooocy/cooocy/metrics-assets/metrics-stats.svg)
 
 <!---
 cooocy/cooocy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
