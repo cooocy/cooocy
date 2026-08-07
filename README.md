@@ -42,7 +42,7 @@
 
 #### ❄️ Stats
 
-![Languages](https://raw.githubusercontent.com/cooocy/cooocy/metrics-assets/metrics-languages.svg)
+![Languages](https://profilekit.vercel.app/api/languages?username=cooocy&theme=synthwave&layout=compact&hide_border=true&hide_title=true&bg_color=1a1b27&text_color=AFCD53&accent_color=EE819E)
 ![AI](https://wormhole.dcyy.cc/token-tide/token-usage/card.svg?period=7d&tool=all&theme=light&timezone=Asia%2FShanghai)
 
 <!---
